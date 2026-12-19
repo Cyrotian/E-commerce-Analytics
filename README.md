@@ -22,7 +22,7 @@ mini_shop/                     dbt project root
 └── dbt_project.yml
 ```
 
-> Note: `marts/` lives at the project root alongside `models/`, not inside it — `mart_product_sales.sql` is the only model there.
+> Note: `marts/` lives at the project root alongside `models/`, not inside it - `mart_product_sales.sql` is the only model there.
 
 ## Data model
 
